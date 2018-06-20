@@ -13,7 +13,7 @@ val iron_set = mods.SetEffect.newSet()
                .withHead(<minecraft:iron_helmet>)
                .withChest(<minecraft:iron_chestplate>)
                .withLegs(<minecraft:iron_leggings>)
-               .withBoots(<minecraft:iron_boots>)
+               .withFeet(<minecraft:iron_boots>)
                .addEffect(<potion:minecraft:slowness>.makePotionEffect(100, 1));
 
 mobs.SetEffect.register(iron_set);
@@ -38,7 +38,7 @@ mods.SetEffect.newSet()
                .withHead(<minecraft:iron_helmet>)
                .withChest(<minecraft:iron_chestplate>)
                .withLegs(<minecraft:iron_leggings>)
-               .withBoots(<minecraft:iron_boots>)
+               .withFeet(<minecraft:iron_boots>)
                .withMainhand(<minecraft:iron_sword>)
                .withOffhand(<minecraft:shield>)
 ```
