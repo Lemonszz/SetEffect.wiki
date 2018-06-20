@@ -66,3 +66,7 @@ val cool_armor = mods.SetEffect.newSet();
 
 mods.SetEffect.register(cool_armor);
 ```
+
+## Examples
+
+### Coming Soon!
