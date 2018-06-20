@@ -1,5 +1,3 @@
-Welcome to the SetEffect wiki!
-
 # Read first!
 This wiki presumes you have some knowledge of [Crafttweaker](https://minecraft.curseforge.com/projects/crafttweaker), if you're not familiar with Crafttweaker [check out the Crafttweaker documentation!](https://crafttweaker.readthedocs.io/en/latest/)!
 
@@ -52,4 +50,14 @@ val effNightVision = <potion:minecraft:night_vision>.makePotionEffect(100, 0);
 
 mods.SetEffect.newSet()
              .addEffect(effNightVision);
+```
+
+##Registering
+
+Armor sets must be registered before they will have any effect ingame.
+Armor sets are registered like so
+```
+val cool_armor = mods.SetEffect.newSet();
+
+mods.SetEffect.register(cool_armor);
 ```
