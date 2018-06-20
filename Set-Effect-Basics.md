@@ -16,7 +16,7 @@ val iron_set = mods.SetEffect.newSet()
                .withFeet(<minecraft:iron_boots>)
                .addEffect(<potion:minecraft:slowness>.makePotionEffect(100, 1));
 
-mobs.SetEffect.register(iron_set);
+mods.SetEffect.register(iron_set);
 ```
 
 This will create an armor set containing a iron helmet, iron chestplate, iron leggings and iron boots. When wearing all pieces of armor, a slowness effect will be applied for 100 ticks, with an amplifier of 1.
