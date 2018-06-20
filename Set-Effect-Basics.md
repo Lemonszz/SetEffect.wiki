@@ -70,6 +70,7 @@ mods.SetEffect.register(cool_armor);
 # Examples
 
 ## Heavy Boots
+Boots with a display name and lore. When wearing iron boots with the same characteristics, the player will get the slowness effect!
 ```
 val heavy_boots = <minecraft:iron_boots>.withDisplayName("Heavy Boots").withLore(["These boots are very heavy!"]);
 
