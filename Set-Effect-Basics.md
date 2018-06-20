@@ -41,3 +41,15 @@ mods.SetEffect.newSet()
 ```
 
 ## Effects
+
+Armor sets may include potion effects that will be applied to the player when wearing the complete set.
+There is no limit to how many potion effects can be added to a set.
+
+See [the Crafttweaker PotionEffect documentation](https://crafttweaker.readthedocs.io/en/latest/#Vanilla/Potions/IPotionEffect/) for more information.
+
+```
+val effNightVision = <potion:minecraft:night_vision>.makePotionEffect(100, 0);
+
+mods.SetEffect.newSet()
+             .addEffect(effNightVision);
+```
