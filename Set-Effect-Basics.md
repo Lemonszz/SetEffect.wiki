@@ -52,7 +52,7 @@ mods.SetEffect.newSet()
              .addEffect(effNightVision);
 ```
 
-##Registering
+## Registering
 
 Armor sets must be registered before they will have any effect ingame.
 Armor sets are registered like so
