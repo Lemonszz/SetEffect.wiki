@@ -67,6 +67,16 @@ val cool_armor = mods.SetEffect.newSet();
 mods.SetEffect.register(cool_armor);
 ```
 
-## Examples
+# Examples
 
-### Coming Soon!
+## Heavy Boots
+```
+val heavy_boots = <minecraft:iron_boots>.withDisplayName("Heavy Boots").withLore(["These boots are very heavy!"]);
+
+val heavy_boots_set = mods.SetEffect.newSet()
+                          .withFeet(heavy_boots)
+                          .addEffect(<potion:minecraft:slowness>.makePotionEffect(100, 3));
+
+mods.SetEffect.register(heavy_boots_set);
+```
+
