@@ -20,7 +20,7 @@ val iron_set = mods.SetEffect.newSet()
 mods.SetEffect.register(iron_set);
 ```
 
-This will create an armor set containing a iron helmet, iron chestplate, iron leggings and iron boots. When wearing all pieces of armor, a slowness effect will be applied for 100 ticks, with an amplifier of 1.
+This will create an armor set containing a iron helmet, diamond chestplate, iron leggings and iron boots. When wearing all pieces of armor, a slowness effect will be applied for 100 ticks, with an amplifier of 1.
 
 # Commands
 SetEffect adds the /seteffect command
