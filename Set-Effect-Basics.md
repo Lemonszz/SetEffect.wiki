@@ -10,8 +10,9 @@ This wiki presumes you have some knowledge of [Crafttweaker](https://minecraft.c
 
 ```
 val iron_set = mods.SetEffect.newSet()
+               .setName("example_set")
                .withHead(<minecraft:iron_helmet>)
-               .withChest(<minecraft:iron_chestplate>)
+               .withChest(<minecraft:diamond_chestplate>)
                .withLegs(<minecraft:iron_leggings>)
                .withFeet(<minecraft:iron_boots>)
                .addEffect(<potion:minecraft:slowness>.makePotionEffect(100, 1));
@@ -20,6 +21,16 @@ mods.SetEffect.register(iron_set);
 ```
 
 This will create an armor set containing a iron helmet, iron chestplate, iron leggings and iron boots. When wearing all pieces of armor, a slowness effect will be applied for 100 ticks, with an amplifier of 1.
+
+# Commands
+SetEffect adds the /seteffect command
+
+As of V2.1.0 there are two subcommands:
+### /seteffect find
+This command will tell you what armor set the item you are holding belongs to. This name is used with the `` getSetFromMaterial `` method when defining a armor set
+
+### /seteffect give [name]
+This command will give your character the set of armor with the given name (warning: this will overwrite any items you are current wearing). The armor set must have a name for this command to be used.
 
 # Armor Sets
 
@@ -41,6 +52,23 @@ mods.SetEffect.newSet()
                .withFeet(<minecraft:iron_boots>)
                .withMainhand(<minecraft:iron_sword>)
                .withOffhand(<minecraft:shield>)
+```
+
+you can also use ` getSetFromMaterial ` to streamline the process, this is the same example, but using `getSetFromMaterial`
+
+```
+mods.SetEffect.newSet()
+               .getSetFromMaterial("iron")
+               .withMainhand(<minecraft:iron_sword>)
+               .withOffhand(<minecraft:shield>)
+```
+If you want to find the name of the particular armor set, see the `/seteffect find` command above
+## Names
+Names are optional but recommended. You can simply give an armor set a name with ``.setName()``. Names allow you to spawn the armor set with ``/seteffect give [name]``. See above for more details on the ``/seteffect`` command.
+
+```
+mods.SetEffect.newSet()
+               .setName("My_Cool_Armor")
 ```
 
 ## Effects
@@ -75,6 +103,7 @@ Boots with a display name and lore. When wearing iron boots with the same charac
 val heavy_boots = <minecraft:iron_boots>.withDisplayName("Heavy Boots").withLore(["These boots are very heavy!"]);
 
 val heavy_boots_set = mods.SetEffect.newSet()
+                          .setName("heavy_boots")
                           .withFeet(heavy_boots)
                           .addEffect(<potion:minecraft:slowness>.makePotionEffect(100, 3));
 
