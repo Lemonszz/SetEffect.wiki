@@ -1,6 +1,8 @@
 # Read first!
 This wiki presumes you have some knowledge of [Crafttweaker](https://minecraft.curseforge.com/projects/crafttweaker), if you're not familiar with Crafttweaker [check out the Crafttweaker documentation!](https://crafttweaker.readthedocs.io/en/latest/)!
 
+### Some of this wiki is outdated, the information is mostly fine,[click this link to see a bunch of up to date examples!](https://gist.github.com/Lemonszz/06ffe0c4eab97ee0de0f6ec7e0900272)
+
 # Useful links
 
 [Crafttweaker](https://minecraft.curseforge.com/projects/crafttweaker)  
